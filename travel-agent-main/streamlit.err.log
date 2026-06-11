@@ -1,0 +1,2 @@
+2026-06-11 10:03:15.220 Uvicorn server started on 127.0.0.1:8501
+Redis MCP cache disabled: No module named 'redis'
